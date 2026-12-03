@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Sahib helps AI companies build trusted brands in developer communities and grow their user base."
+    />
+    <meta name="theme-color" content="#f3f0e8" />
+    <title>Sahib's Portfolio</title>
+    <style>
+:root {
+  color-scheme: light;
+  --paper: #f3f0e8;
+  --paper-deep: #e8e4da;
+  --ink: #1c211e;
+  --ink-soft: #585b54;
+  --orange: #f15b35;
+  --yellow: #ead756;
+  --line: rgba(28, 33, 30, 0.22);
+  --display: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 5.5rem);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { color: var(--paper); background: var(--orange); }
+
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.8rem 1rem;
+  transform: translateY(-150%);
+  background: var(--ink);
+  color: var(--paper);
+}
+.skip-link:focus { transform: translateY(0); }
+
+.site-header {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  min-height: 6rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.1rem var(--gutter);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.wordmark-mark, .footer-mark {
+  display: grid;
+  width: 2.45rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.2rem;
+  letter-spacing: -0.1em;
+}
+.wordmark small { color: var(--ink-soft); font-size: 0.56rem; font-weight: 600; }
+
+.primary-nav { display: flex; align-items: center; gap: clamp(1.25rem, 3.5vw, 3.5rem); }
+.primary-nav a {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.primary-nav a:not(.nav-contact):hover { color: var(--orange); }
+.primary-nav .nav-contact {
+  padding: 0.85rem 1.05rem;
+  border: 1px solid var(--ink);
+  border-radius: 2rem;
+  transition: background 180ms ease, color 180ms ease;
+}
+.nav-contact span { margin-left: 0.7rem; font-size: 1rem; }
+.primary-nav .nav-contact:hover { background: var(--ink); color: var(--paper); }
+.menu-toggle { display: none; }
+
+.hero {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: min(850px, 100svh);
+  grid-template-columns: 1.1fr 0.9fr;
+  overflow: hidden;
+  padding: 9.5rem var(--gutter) 7.5rem;
+  align-items: center;
+}
+.hero-copy { position: relative; z-index: 2; min-width: 0; padding-bottom: 1rem; }
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1.65rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+.status-dot { width: 0.48rem; height: 0.48rem; border-radius: 50%; background: var(--orange); }
+h1, h2, h3, p { margin-top: 0; }
+.hero h1, .about h2, .practice h2, .experience h2, .community h2, .contact h2 {
+  margin-bottom: 0;
+  font-family: var(--display);
+  font-weight: 900;
+  letter-spacing: -0.095em;
+  line-height: 0.82;
+}
+.hero h1 {
+  position: relative;
+  z-index: 1;
+  width: 120%;
+  min-width: 0;
+  font-size: clamp(4.6rem, 10.2vw, 10rem);
+}
+.hero h1 > span:first-of-type, .about h2 span, .practice h2 span, .experience h2 span, .community h2 span { color: var(--orange); }
+.hero-bottom { display: flex; max-width: 33rem; align-items: end; justify-content: space-between; gap: 1.5rem; margin-top: 2.4rem; }
+.hero-intro { max-width: 24rem; margin-bottom: 0; color: #41443d; font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.65; }
+.round-link {
+  display: grid;
+  width: 3.35rem;
+  height: 3.35rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  font-size: 1.4rem;
+  text-decoration: none;
+  transition: transform 180ms ease, background 180ms ease, color 180ms ease;
+}
+.round-link:hover { transform: translateY(0.2rem); background: var(--ink); color: var(--paper); }
+
+.hero-art {
+  position: relative;
+  width: min(44vw, 36rem);
+  aspect-ratio: 0.94;
+  justify-self: end;
+  margin: 0 -3vw 1rem 0;
+  overflow: hidden;
+  background: var(--yellow);
+}
+.sun-shape {
+  position: absolute;
+  top: 21%;
+  left: 23%;
+  width: 55%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--orange);
+}
+.sun-shape::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 19%;
+  aspect-ratio: 1;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+.orbit { position: absolute; top: 50%; left: 50%; width: 83%; height: 42%; border: 1px solid var(--ink); border-radius: 50%; transform: translate(-50%, -50%) rotate(-42deg); }
+.orbit-two { width: 100%; height: 55%; transform: translate(-50%, -50%) rotate(53deg); }
+.art-caption { position: absolute; z-index: 1; font-size: 0.56rem; font-weight: 800; letter-spacing: 0.12em; }
+.art-caption span { color: var(--ink-soft); font-weight: 500; }
+.art-caption-top { top: 1.5rem; left: 1.5rem; }
+.art-caption-bottom { bottom: 1.5rem; left: 1.5rem; line-height: 1.6; }
+.art-index { position: absolute; right: 1.5rem; bottom: 1.45rem; font-family: var(--display); font-size: 1.35rem; letter-spacing: -0.1em; }
+.art-cross { position: absolute; z-index: 2; font-size: 1.7rem; font-weight: 300; }
+.cross-one { top: 22%; right: 22%; }
+.cross-two { bottom: 22%; left: 20%; }
+
+.hero-ticker {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  height: 3.4rem;
+  align-items: center;
+  overflow: hidden;
+  background: var(--orange);
+  transform: rotate(-1.1deg) scale(1.02);
+  transform-origin: left center;
+}
+.ticker-track { display: flex; width: max-content; align-items: center; gap: 2.3rem; animation: ticker 28s linear infinite; }
+.ticker-track span { font-size: 0.67rem; font-weight: 900; letter-spacing: 0.15em; white-space: nowrap; }
+.ticker-track b { font-size: 1.1rem; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+
+.section-pad { padding: clamp(5rem, 10vw, 10rem) var(--gutter); }
+.section-label { display: flex; align-items: center; gap: 1rem; color: var(--ink-soft); font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; }
+.label-line { height: 1px; flex: 1; background: var(--line); }
+.section-label > span:last-child { white-space: nowrap; }
+
+.about { position: relative; min-height: 42rem; overflow: hidden; }
+.about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 8vw; align-items: start; margin-top: clamp(4rem, 8vw, 7rem); }
+.about h2, .practice h2, .experience h2 { font-size: clamp(4rem, 8.5vw, 8rem); }
+.about-copy { position: relative; z-index: 1; display: grid; max-width: 42rem; grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr); align-items: start; gap: clamp(1rem, 2.4vw, 2rem); padding-top: 0.4rem; }
+.portrait-card { margin: 0; padding: 0.45rem 0.45rem 0.65rem; background: var(--paper-deep); transform: rotate(-2deg); }
+.portrait-card img { display: block; width: 100%; aspect-ratio: 0.92; object-fit: cover; object-position: center 26%; }
+.portrait-card figcaption { padding: 0.55rem 0.15rem 0; color: var(--ink-soft); font-size: 0.5rem; font-weight: 800; letter-spacing: 0.1em; }
+.about-writing { min-width: 0; }
+.about-lede { margin-bottom: 1.6rem; font-size: clamp(1.35rem, 2.3vw, 2.1rem); font-weight: 600; letter-spacing: -0.045em; line-height: 1.25; }
+.body-copy { max-width: 30rem; color: #41443d; font-size: 1.05rem; line-height: 1.75; }
+.text-link { display: inline-flex; gap: 1rem; margin-top: 1rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--ink); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-decoration: none; text-transform: uppercase; }
+.about-stamp { position: absolute; right: 7%; bottom: -5rem; display: flex; width: 14rem; height: 14rem; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; color: var(--ink-soft); transform: rotate(-15deg); }
+.about-stamp span { font-family: var(--display); font-size: 1.1rem; letter-spacing: -0.06em; line-height: 0.95; }
+.about-stamp i { color: var(--orange); font-style: normal; }
+.about-stamp b { position: absolute; right: 3rem; bottom: 2.1rem; color: var(--orange); font-size: 1.5rem; }
+
+.contact { background: var(--ink); color: var(--paper); }
+.section-label-light { color: #b6b8ad; }
+.section-label-light .label-line { background: rgba(243, 240, 232, 0.25); }
+
+.practice-grid, .experience-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 7vw; margin-top: 5rem; }
+.practice-list { border-top: 1px solid var(--line); }
+.practice-item { display: grid; grid-template-columns: 2rem 1fr 2rem; gap: 1rem; align-items: start; padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+.practice-number { padding-top: 0.12rem; color: var(--orange); font-size: 0.65rem; font-weight: 800; }
+.practice-item h3 { margin: 0 0 0.5rem; color: #c64023; font-size: 0.95rem; font-weight: 900; letter-spacing: 0.05em; }
+.practice-item p { max-width: 30rem; margin: 0; color: #41443d; font-size: 0.98rem; line-height: 1.7; }
+.practice-symbol { justify-self: end; font-size: 1.1rem; }
+
+.experience { padding-top: 2rem; background: var(--paper-deep); }
+.experience-row { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 1rem; align-items: start; padding: 1.3rem 0; border-top: 1px solid var(--line); }
+.experience-row > span:first-child, .experience-note { padding-top: 0.15rem; color: #41443d; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; }
+.experience-row h3 { margin: 0 0 0.35rem; color: #c64023; font-size: 0.98rem; font-weight: 900; letter-spacing: 0.04em; }
+.experience-row p { margin: 0; color: #41443d; font-size: 0.9rem; }
+.experience-footnote { margin: 1.8rem 0 0; color: #41443d; font-size: 0.95rem; line-height: 1.65; }
+
+.community-heading { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 7vw; align-items: end; margin: 5rem 0 3rem; }
+.community h2 { margin: 0; font-size: clamp(3.8rem, 8vw, 7.5rem); }
+.community-heading p { max-width: 35rem; margin: 0; color: #41443d; font-size: 1.08rem; line-height: 1.75; }
+.event-gallery { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; }
+.event-card { position: relative; min-width: 0; margin: 0; overflow: hidden; background: var(--paper-deep); }
+.event-card img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 450ms ease; }
+.event-card::after { position: absolute; inset: auto 0 0; height: 38%; background: linear-gradient(transparent, rgba(0, 0, 0, 0.65)); content: ""; pointer-events: none; }
+.event-card figcaption { position: absolute; z-index: 1; bottom: 0; left: 0; padding: 1rem; color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.09em; }
+.event-card:hover img { transform: scale(1.035); }
+.event-card-tall { grid-column: span 5; aspect-ratio: 0.88; }
+.event-card-wide { grid-column: span 7; aspect-ratio: 1.5; }
+.event-card-third { grid-column: span 4; aspect-ratio: 0.92; }
+.event-card-group { grid-column: span 4; aspect-ratio: 1.15; }
+.event-card-featured { grid-column: 3 / span 8; aspect-ratio: 1.4; }
+
+.contact { position: relative; overflow: hidden; }
+.contact-content { position: relative; z-index: 1; margin: 5rem 0 0 10%; }
+.contact .eyebrow { color: #b6b8ad; }
+.contact h2 { font-size: clamp(4.5rem, 10.5vw, 10rem); }
+.contact h2 span { color: var(--orange); }
+.contact-bottom { display: grid; max-width: 64rem; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); align-items: start; gap: clamp(2rem, 6vw, 5rem); margin-top: 3rem; }
+.contact-bottom > p { max-width: 24rem; margin: 0; color: #d3d4cd; font-size: 1rem; line-height: 1.7; }
+.contact-links { min-width: 0; }
+.contact-links-heading { margin: 0 0 0.6rem; color: #d3d4cd; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; }
+.contact-links-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; border-top: 1px solid rgba(243, 240, 232, 0.25); }
+.contact-link { display: grid; min-width: 0; grid-template-columns: 1fr auto; gap: 0.35rem 0.8rem; align-items: center; padding: 0.85rem 0; border-bottom: 1px solid rgba(243, 240, 232, 0.25); color: var(--paper); text-decoration: none; }
+.contact-link > span { color: #d3d4cd; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.09em; }
+.contact-link strong { overflow-wrap: anywhere; font-size: 0.88rem; font-weight: 800; }
+.contact-link b { grid-column: 2; grid-row: 1 / span 2; color: var(--orange); font-size: 1.1rem; }
+.contact-link:hover strong { color: var(--orange); }
+.contact-spark { position: absolute; top: 20%; right: 10%; color: var(--orange); font-size: clamp(5rem, 12vw, 12rem); animation: slow-spin 30s linear infinite; }
+@keyframes slow-spin { to { transform: rotate(360deg); } }
+
+.site-footer { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 2rem; padding: 1.4rem var(--gutter); background: var(--orange); }
+.footer-mark { background: var(--ink); color: var(--paper); text-decoration: none; }
+.site-footer p, .site-footer small, .footer-links { margin: 0; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; }
+.site-footer p span { margin: 0 0.5rem; }
+.footer-links { display: flex; gap: 1.3rem; }
+.footer-links a { text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
+
+.js-ready [data-reveal] { opacity: 0; transform: translateY(1.5rem); transition: opacity 700ms ease, transform 700ms cubic-bezier(.2,.7,.2,1); }
+.js-ready [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+
+@media (max-width: 800px) {
+  .hero { min-height: auto; grid-template-columns: 1fr; padding-top: 9rem; padding-bottom: 6rem; }
+  .hero h1 { width: 100%; font-size: clamp(4rem, 11vw, 6.8rem); }
+  .hero-art { position: absolute; top: 14rem; right: -14vw; width: 48vw; opacity: 0.76; }
+  .hero-copy { min-height: 34rem; display: flex; flex-direction: column; justify-content: center; }
+  .hero-bottom { position: relative; z-index: 1; }
+  .about-grid, .practice-grid, .experience-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .community-heading { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 3.8rem; }
+  .event-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .event-card-tall, .event-card-wide, .event-card-third, .event-card-group, .event-card-featured { grid-column: span 1; aspect-ratio: 1; }
+  .event-card-tall, .event-card-third { aspect-ratio: 0.82; }
+  .event-card-featured { grid-column: 1 / -1; aspect-ratio: 1.35; }
+  .about-stamp { right: -2rem; bottom: -6rem; opacity: 0.6; }
+  .practice h2 br, .experience h2 br { display: none; }
+  .practice h2, .experience h2 { font-size: clamp(3.9rem, 12vw, 6.5rem); }
+  .contact-content { margin-left: 0; }
+}
+
+@media (max-width: 600px) {
+  :root { --gutter: 1.25rem; }
+  html { scroll-padding-top: 4rem; }
+  .site-header { min-height: 4.8rem; padding-top: 0.8rem; padding-bottom: 0.8rem; }
+  .menu-toggle { display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
+  .menu-icon { display: grid; gap: 0.28rem; }
+  .menu-icon i { display: block; width: 1.2rem; height: 1px; background: currentColor; transition: transform 180ms ease; }
+  .menu-toggle[aria-expanded="true"] .menu-icon i:first-child { transform: translateY(0.16rem) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] .menu-icon i:last-child { transform: translateY(-0.16rem) rotate(-45deg); }
+  .primary-nav { position: absolute; top: calc(100% - 0.2rem); right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 0.5rem var(--gutter) 1.1rem; background: var(--paper); }
+  .primary-nav.is-open { display: flex; flex-direction: column; }
+  .primary-nav a { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+  .primary-nav .nav-contact { align-self: flex-start; margin-top: 0.8rem; padding: 0.75rem 1rem; border: 1px solid var(--ink); }
+  .hero { min-height: 47rem; padding-top: 7rem; padding-bottom: 5.4rem; }
+  .hero-copy { min-height: 35rem; justify-content: center; }
+  .hero h1 { font-size: clamp(2.5rem, 12vw, 4.2rem); }
+  .hero-art { top: 9rem; right: -23vw; width: 67vw; opacity: 0.44; }
+  .hero-intro { max-width: 16rem; font-size: 0.95rem; }
+  .hero-bottom { width: 100%; gap: 0.75rem; margin-top: 1.8rem; }
+  .hero-intro { min-width: 0; max-width: calc(100% - 3.75rem); flex: 1; }
+  .round-link { width: 2.9rem; height: 2.9rem; }
+  .hero-ticker { height: 2.8rem; }
+  .ticker-track { gap: 1.4rem; }
+  .ticker-track span { font-size: 0.58rem; }
+  .section-pad { padding-top: 5rem; padding-bottom: 5rem; }
+  .section-label { gap: 0.65rem; font-size: 0.58rem; }
+  .section-label > span:last-child { display: none; }
+  .about-grid { margin-top: 3.8rem; gap: 2.5rem; }
+  .about h2 { font-size: clamp(4.2rem, 17vw, 6rem); }
+  .about-copy { grid-template-columns: 1fr; }
+  .portrait-card { width: min(68%, 15rem); margin-bottom: 0.75rem; }
+  .about-lede { font-size: 1.35rem; }
+  .about-stamp { width: 10rem; height: 10rem; right: -3rem; bottom: -4rem; }
+  .about-stamp span { font-size: 0.85rem; }
+  .about-stamp b { right: 2rem; bottom: 1.2rem; }
+  .practice-grid, .experience-grid { margin-top: 3.8rem; }
+  .practice-grid { gap: 2.5rem; }
+  .experience h2 { font-size: clamp(3.2rem, 15vw, 5rem); }
+  .practice-item { grid-template-columns: 1.5rem 1fr 1.3rem; gap: 0.7rem; }
+  .experience { padding-top: 1rem; }
+  .experience-grid { gap: 2.5rem; }
+  .experience-row { grid-template-columns: 5.8rem 1fr; gap: 0.6rem; }
+  .experience-note { grid-column: 2; }
+  .contact-content { margin-top: 3.8rem; }
+  .community h2 { font-size: clamp(3.1rem, 13vw, 5rem); }
+  .event-gallery { grid-template-columns: 1fr; gap: 0.9rem; }
+  .event-card-tall, .event-card-third { aspect-ratio: 0.9; }
+  .event-card-wide, .event-card-group, .event-card-featured { grid-column: 1; aspect-ratio: 1.2; }
+  .contact h2 { font-size: clamp(2.4rem, 11vw, 4.3rem); }
+  .contact-spark { top: 16%; right: -0.4rem; opacity: 0.65; }
+  .contact-bottom { grid-template-columns: 1fr; gap: 2rem; margin-top: 2.5rem; }
+  .contact-links-grid { grid-template-columns: 1fr; }
+  .site-footer { grid-template-columns: auto 1fr; gap: 1.2rem; }
+  .site-footer p { line-height: 1.5; }
+  .footer-links { grid-column: 1 / 2; flex-direction: column; gap: 0.6rem; }
+  .site-footer small { grid-column: 2; justify-self: end; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .js-ready [data-reveal] { opacity: 1; transform: none; }
+}
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Sahib, home">
+        <span class="wordmark-mark" aria-hidden="true">S.</span>
+        <span>SAHIB<br /><small>PERSONAL PORTFOLIO</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#practice">Practice</a>
+        <a href="#community">Community</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> BENGALURU · AVAILABLE WORLDWIDE</p>
+          <h1 id="hero-title">HELPING AI<br />BRANDS REACH<br /><span>DEVELOPERS.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-intro">I help AI companies—especially in Physical AI and AI engineering—build developer communities, strengthen their brand, and grow users.</p>
+            <a class="round-link" href="#practice" aria-label="Explore services"><span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract geometric illustration">
+          <div class="art-caption art-caption-top">FIG. 01 <span>— COMMUNITY IN MOTION</span></div>
+          <div class="sun-shape" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="art-cross cross-one" aria-hidden="true">+</div>
+          <div class="art-cross cross-two" aria-hidden="true">+</div>
+          <div class="art-caption art-caption-bottom">BUILD TRUST<br /><span>GROW TOGETHER</span></div>
+          <span class="art-index" aria-hidden="true">01</span>
+        </div>
+        <div class="hero-ticker" aria-hidden="true">
+          <div class="ticker-track">
+            <span>DEVELOPER FIRST</span><b>✳</b><span>QUALITY ALWAYS</span><b>✳</b>
+            <span>DEVELOPER FIRST</span><b>✳</b><span>QUALITY ALWAYS</span><b>✳</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span><span>COMMUNITY, CRAFT, AND GROWTH</span></div>
+        <div class="about-grid">
+          <h2 id="about-title">ABOUT<br /><span>SAHIB.</span></h2>
+          <div class="about-copy">
+            <figure class="portrait-card">
+              <img src="assets/portrait.png" alt="Portrait of Sahib" />
+              <figcaption>SAHIB / PORTRAIT</figcaption>
+            </figure>
+            <div class="about-writing">
+              <p class="about-lede">I work at the intersection of developer advocacy, Physical AI, and AI engineering.</p>
+              <p class="body-copy">I’ve built active communities and partnered with multiple companies to grow their reach among developers. I bring a community-first approach to every project and care deeply about delivering high-quality work.</p>
+              <a class="text-link" href="#contact">LET’S CONNECT <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="about-stamp" aria-hidden="true"><span>GOOD<br />THINGS<br />TAKE<br /><i>SHAPE</i></span><b>✳</b></div>
+      </section>
+
+      <section class="practice section-pad" id="practice" aria-labelledby="practice-title">
+        <div class="section-label"><span>02 / WHAT I DO</span><span class="label-line"></span><span>AREAS OF PRACTICE</span></div>
+        <div class="practice-grid">
+          <h2 id="practice-title">HOW I<br /><span>CAN HELP.</span></h2>
+          <div class="practice-list">
+            <article class="practice-item"><span class="practice-number">01</span><div><h3>DEVELOPER ADVOCACY</h3><p>Help AI companies build trust and meaningful connections with developers.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">02</span><div><h3>COMMUNITY BUILDING</h3><p>Grow active developer communities where people can learn, connect, and participate.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">03</span><div><h3>DEVELOPER BRAND</h3><p>Shape a clear, credible brand that resonates with the people building with your product.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">04</span><div><h3>USER GROWTH</h3><p>Turn developer awareness and community engagement into product discovery and adoption.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">05</span><div><h3>PHYSICAL AI</h3><p>Build developer awareness and community around AI systems that interact with the physical world.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">06</span><div><h3>AI ENGINEERING</h3><p>Make AI engineering products easier for developers to understand, explore, and adopt.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-pad" aria-labelledby="experience-title">
+        <div class="section-label"><span>03 / EXPERIENCE</span><span class="label-line"></span><span>THE SHORT VERSION</span></div>
+        <div class="experience-grid">
+          <h2 id="experience-title">WHERE I’VE<br /><span>BEEN.</span></h2>
+          <div class="experience-list">
+            <div class="experience-row"><span>2+ YEARS</span><div><h3>DEVELOPER ADVOCATE</h3><p>CODEBASICS</p></div><span class="experience-note">CURRENT ROLE</span></div>
+            <p class="experience-footnote">Based in Bengaluru and available to work with teams around the world.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="community section-pad" id="community" aria-labelledby="community-title">
+        <div class="section-label"><span>04 / COMMUNITY</span><span class="label-line"></span><span>MEETUPS, HACKATHONS, AND MORE</span></div>
+        <div class="community-heading">
+          <h2 id="community-title">BUILDING<br />IN <span>COMMUNITY.</span></h2>
+          <p>I’ve worked on and organized meetups, hackathons, and other community events—bringing developers together to share ideas, learn, and build.</p>
+        </div>
+        <div class="event-gallery">
+          <figure class="event-card event-card-tall">
+            <img src="assets/physical-ai-talk.jpg" alt="Sahib speaking into a microphone at a developer event" loading="lazy" decoding="async" />
+            <figcaption>SHARING WITH DEVELOPERS</figcaption>
+          </figure>
+          <figure class="event-card event-card-wide">
+            <img src="assets/community-meetup.jpg" alt="A large group gathered at a community meetup" loading="lazy" decoding="async" />
+            <figcaption>COMMUNITY MEETUP</figcaption>
+          </figure>
+          <figure class="event-card event-card-third">
+            <img src="assets/meetup-talk.jpg" alt="Sahib speaking to attendees at a meetup" loading="lazy" decoding="async" />
+            <figcaption>MEETUPS &amp; TALKS</figcaption>
+          </figure>
+          <figure class="event-card event-card-third">
+            <img src="assets/developer-gathering.jpg" alt="A small group of developers gathered outdoors" loading="lazy" decoding="async" />
+            <figcaption>DEVELOPER GATHERING</figcaption>
+          </figure>
+          <figure class="event-card event-card-group">
+            <img src="assets/community-group.jpg" alt="Group photo at a developer community event" loading="lazy" decoding="async" />
+            <figcaption>COMMUNITY EVENT</figcaption>
+          </figure>
+          <figure class="event-card event-card-featured">
+            <img src="assets/community-outdoor.jpg" alt="Developers together at an outdoor community gathering" loading="lazy" decoding="async" />
+            <figcaption>COMMUNITY IN ACTION</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="section-label section-label-light"><span>05 / SAY HELLO</span><span class="label-line"></span><span>THE NEXT PART STARTS HERE</span></div>
+        <div class="contact-content">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR GLOBAL COLLABORATIONS</p>
+          <h2 id="contact-title">LET’S MAKE<br />SOMETHING<br /><span>MATTER.</span></h2>
+          <div class="contact-bottom">
+            <p>Based in Bengaluru and available worldwide. Get in touch to talk about developer advocacy, community building, or growth.</p>
+            <div class="contact-links">
+              <p class="contact-links-heading">CONNECT WITH ME</p>
+              <div class="contact-links-grid">
+                <a class="contact-link" href="mailto:hello@sahibmusharraf.com"><span>EMAIL</span><strong>hello@sahibmusharraf.com</strong><b aria-hidden="true">↗</b></a>
+                <a class="contact-link" href="https://www.linkedin.com/in/sahib-musharraf/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Professional profile</strong><b aria-hidden="true">↗</b></a>
+                <a class="contact-link" href="https://github.com/Sahib-Musharraf" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>Sahib-Musharraf</strong><b aria-hidden="true">↗</b></a>
+                <a class="contact-link" href="https://x.com/sahib_404" target="_blank" rel="noopener noreferrer"><span>X</span><strong>@sahib_404</strong><b aria-hidden="true">↗</b></a>
+                <a class="contact-link" href="https://whatsapp.com/channel/0029Vb77RuSBFLgRGQGMUT35" target="_blank" rel="noopener noreferrer"><span>WHATSAPP CHANNEL</span><strong>Join the channel</strong><b aria-hidden="true">↗</b></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-spark" aria-hidden="true">✳</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-mark" href="#top">S.</a>
+      <p>MADE WITH INTENTION <span>✳</span> BENGALURU · WORLDWIDE</p>
+      <div class="footer-links"><a href="#top">BACK TO TOP ↑</a></div>
+      <small>© <span id="current-year">2026</span> SAHIB</small>
+    </footer>
+    <script>
+const menuToggle = document.querySelector(".menu-toggle");
+const primaryNav = document.querySelector("#primary-nav");
+
+if (menuToggle && primaryNav) {
+  menuToggle.addEventListener("click", () => {
+    const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+    primaryNav.classList.toggle("is-open", !isExpanded);
+  });
+
+  primaryNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menuToggle.setAttribute("aria-expanded", "false");
+      primaryNav.classList.remove("is-open");
+    });
+  });
+}
+
+const year = document.querySelector("#current-year");
+if (year) year.textContent = String(new Date().getFullYear());
+
+const revealTargets = document.querySelectorAll(
+  ".section-label, .about-grid, .practice-item, .experience-row, .community-heading, .event-card, .contact-content",
+);
+
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("js-ready");
+  revealTargets.forEach((element) => element.setAttribute("data-reveal", ""));
+
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 },
+  );
+
+  revealTargets.forEach((element) => revealObserver.observe(element));
+}
+    </script>
+  </body>
+</html>
