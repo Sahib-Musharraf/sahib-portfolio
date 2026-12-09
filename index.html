@@ -143,9 +143,10 @@ h1, h2, h3, p { margin-top: 0; }
   z-index: 1;
   width: 100%;
   min-width: 0;
-  font-size: clamp(3.5rem, 7.2vw, 8rem);
+  font-size: clamp(3.2rem, 6.2vw, 6.5rem);
 }
-.hero h1 > span:first-of-type, .about h2 span, .practice h2 span, .experience h2 span, .community h2 span { color: var(--orange); }
+.hero h1 > span:first-of-type { color: var(--orange); }
+.about h2 span, .practice h2 span, .experience h2 span, .community h2 span { color: var(--ink-soft); }
 .hero-bottom { display: flex; max-width: 33rem; align-items: end; justify-content: space-between; gap: 1.5rem; margin-top: 2.4rem; }
 .hero-intro { max-width: 24rem; margin-bottom: 0; color: var(--ink-soft); font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.65; }
 .round-link {
@@ -177,7 +178,7 @@ h1, h2, h3, p { margin-top: 0; }
 
 .about { position: relative; overflow: hidden; }
 .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 8vw; align-items: start; margin-top: clamp(2rem, 4vw, 3rem); }
-.about h2, .practice h2, .experience h2 { font-size: clamp(4rem, 8.5vw, 8rem); }
+.about h2, .practice h2, .experience h2 { font-size: clamp(3.4rem, 7.2vw, 6.6rem); }
 .about-copy { position: relative; z-index: 1; max-width: 42rem; padding-top: 0.4rem; }
 .about-writing { min-width: 0; }
 .about-lede { margin-bottom: 1.6rem; font-size: clamp(1.35rem, 2.3vw, 2.1rem); font-weight: 600; letter-spacing: -0.045em; line-height: 1.25; }
@@ -190,15 +191,15 @@ h1, h2, h3, p { margin-top: 0; }
 .practice-grid, .experience-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 7vw; margin-top: 3rem; }
 .practice-list { border-top: 1px solid var(--line); }
 .practice-item { display: grid; grid-template-columns: 2rem 1fr 2rem; gap: 1rem; align-items: start; padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
-.practice-number { padding-top: 0.12rem; color: var(--orange); font-size: 0.65rem; font-weight: 800; }
-.practice-item h3 { margin: 0 0 0.5rem; color: var(--orange); font-size: 0.95rem; font-weight: 900; letter-spacing: 0.05em; }
+.practice-number { padding-top: 0.12rem; color: var(--ink-soft); font-size: 0.65rem; font-weight: 800; }
+.practice-item h3 { margin: 0 0 0.5rem; color: var(--ink); font-size: 0.95rem; font-weight: 900; letter-spacing: 0.05em; }
 .practice-item p { max-width: 30rem; margin: 0; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.7; }
 .practice-symbol { justify-self: end; font-size: 1.1rem; }
 
 .experience { padding-top: 2rem; background: var(--paper-deep); }
 .experience-row { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 1rem; align-items: start; padding: 1.3rem 0; border-top: 1px solid var(--line); }
 .experience-row > span:first-child, .experience-note { padding-top: 0.15rem; color: var(--ink-soft); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; }
-.experience-row h3 { margin: 0 0 0.35rem; color: var(--orange); font-size: 0.98rem; font-weight: 900; letter-spacing: 0.04em; }
+.experience-row h3 { margin: 0 0 0.35rem; color: var(--ink); font-size: 0.98rem; font-weight: 900; letter-spacing: 0.04em; }
 .experience-row p { margin: 0; color: var(--ink-soft); font-size: 0.9rem; }
 .experience-collaborations { margin-top: 2rem; }
 .experience-collaborations h3 { margin: 0 0 0.75rem; color: var(--ink-soft); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; }
@@ -207,7 +208,7 @@ h1, h2, h3, p { margin-top: 0; }
 .collaboration-links a:hover { border-color: var(--orange); color: var(--orange); }
 
 .community-heading { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 7vw; align-items: end; margin: 3rem 0 2rem; }
-.community h2 { margin: 0; font-size: clamp(3.8rem, 8vw, 7.5rem); }
+.community h2 { margin: 0; font-size: clamp(3.3rem, 6.8vw, 6.2rem); }
 .community-heading p { max-width: 35rem; margin: 0; color: var(--ink-soft); font-size: 1.08rem; line-height: 1.75; }
 .event-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .event-card { position: relative; min-width: 0; aspect-ratio: 1.2; margin: 0; overflow: hidden; background: var(--paper-deep); }
@@ -218,8 +219,8 @@ h1, h2, h3, p { margin-top: 0; }
 .contact { position: relative; overflow: hidden; }
 .contact-content { position: relative; z-index: 1; margin: 3rem 0 0 10%; }
 .contact .eyebrow { color: var(--ink-soft); }
-.contact h2 { font-size: clamp(4.5rem, 10.5vw, 10rem); }
-.contact h2 span { color: var(--orange); }
+.contact h2 { font-size: clamp(3.8rem, 8.6vw, 8.2rem); }
+.contact h2 span { color: var(--ink-soft); }
 .contact-bottom { display: grid; max-width: 64rem; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); align-items: start; gap: clamp(2rem, 6vw, 5rem); margin-top: 3rem; }
 .contact-bottom > p { max-width: 24rem; margin: 0; color: var(--ink-soft); font-size: 1rem; line-height: 1.7; }
 .contact-links { min-width: 0; }
@@ -230,10 +231,17 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-link strong { overflow-wrap: anywhere; font-size: 0.88rem; font-weight: 800; }
 .contact-link b { grid-column: 2; grid-row: 1 / span 2; color: var(--orange); font-size: 1.1rem; }
 .contact-link:hover strong { color: var(--orange); }
-.contact-spark { position: absolute; top: 20%; right: 10%; color: var(--orange); font-size: clamp(5rem, 12vw, 12rem); animation: slow-spin 30s linear infinite; }
+.contact-link.is-glitching > span, .contact-link.is-glitching strong { animation: contact-text-glitch 280ms steps(2, end); }
+@keyframes contact-text-glitch {
+  0%, 100% { transform: translateX(0); text-shadow: none; }
+  25% { transform: translateX(-1px); text-shadow: 1px 0 var(--orange), -1px 0 var(--ink-soft); }
+  50% { transform: translateX(1px); text-shadow: -1px 0 var(--orange), 1px 0 var(--ink); }
+  75% { transform: translateX(-0.5px); text-shadow: 1px 0 var(--ink-soft); }
+}
+.contact-spark { position: absolute; top: 20%; right: 10%; color: var(--ink-soft); font-size: clamp(5rem, 12vw, 12rem); animation: slow-spin 30s linear infinite; }
 @keyframes slow-spin { to { transform: rotate(360deg); } }
 
-.site-footer { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 2rem; padding: 1.4rem var(--gutter); border-top: 2px solid var(--orange); background: var(--paper-deep); color: var(--ink); }
+.site-footer { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 2rem; padding: 1.4rem var(--gutter); border-top: 1px solid var(--line); background: var(--paper-deep); color: var(--ink); }
 .footer-mark { text-decoration: none; }
 .site-footer p, .site-footer small, .footer-links { margin: 0; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; }
 .footer-links { display: flex; gap: 1.3rem; }
@@ -247,7 +255,7 @@ h1, h2, h3, p { margin-top: 0; }
 
 @media (max-width: 800px) {
   .hero { min-height: auto; grid-template-columns: 1fr; padding-top: 8rem; padding-bottom: 4rem; }
-  .hero h1 { width: 100%; font-size: clamp(4rem, 10vw, 6.8rem); }
+  .hero h1 { width: 100%; font-size: clamp(3.3rem, 8.5vw, 5.6rem); }
   .hero h1, .about h2, .practice h2, .experience h2, .community h2, .contact h2 {
     letter-spacing: -0.055em;
     line-height: 0.98;
@@ -259,7 +267,7 @@ h1, h2, h3, p { margin-top: 0; }
   .community-heading { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 2rem; }
   .event-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .practice h2 br, .experience h2 br { display: none; }
-  .practice h2, .experience h2 { font-size: clamp(3.9rem, 12vw, 6.5rem); }
+  .practice h2, .experience h2 { font-size: clamp(3.2rem, 10vw, 5.4rem); }
   .contact-content { margin-left: 0; }
 }
 
@@ -277,7 +285,7 @@ h1, h2, h3, p { margin-top: 0; }
   .primary-nav a { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
   .primary-nav .nav-contact { align-self: flex-start; margin-top: 0.8rem; padding: 0.75rem 1rem; border: 1px solid var(--ink); }
   .hero { padding-top: 6rem; padding-bottom: 3rem; }
-  .hero h1 { font-size: clamp(2.3rem, 11vw, 4rem); }
+  .hero h1 { font-size: clamp(2.2rem, 9.5vw, 3.5rem); }
   .hero-focus { gap: 0.45rem; }
   .hero-focus-label { font-size: 0.52rem; letter-spacing: 0.08em; }
   .hero-focus-word { font-size: clamp(1.2rem, 6.5vw, 1.65rem); }
@@ -290,21 +298,21 @@ h1, h2, h3, p { margin-top: 0; }
   .section-label { gap: 0.65rem; font-size: 0.58rem; }
   .section-label > span:last-child { display: none; }
   .about-grid { margin-top: 2rem; gap: 2rem; }
-  .about h2 { font-size: clamp(3rem, 13vw, 4.6rem); }
+  .about h2 { font-size: clamp(2.7rem, 11vw, 4rem); }
   .about-lede { font-size: 1.35rem; }
   .practice-grid, .experience-grid { margin-top: 2rem; }
   .practice-grid { gap: 2rem; }
   .practice h2 br, .experience h2 br { display: block; }
-  .practice h2, .experience h2 { font-size: clamp(2.7rem, 10vw, 3.8rem); }
+  .practice h2, .experience h2 { font-size: clamp(2.5rem, 9vw, 3.4rem); }
   .practice-item { grid-template-columns: 1.5rem 1fr 1.3rem; gap: 0.7rem; }
   .experience { padding-top: 1rem; }
   .experience-grid { gap: 2rem; }
   .experience-row { grid-template-columns: 5.8rem 1fr; gap: 0.6rem; }
   .experience-note { grid-column: 2; }
   .contact-content { margin-top: 2rem; }
-  .community h2 { font-size: clamp(2.6rem, 11.5vw, 4.2rem); }
+  .community h2 { font-size: clamp(2.4rem, 9.5vw, 3.7rem); }
   .event-gallery { grid-template-columns: 1fr; gap: 0.9rem; }
-  .contact h2 { font-size: clamp(2.3rem, 10vw, 4rem); }
+  .contact h2 { font-size: clamp(2.1rem, 9vw, 3.6rem); }
   .contact-spark { top: 16%; right: -0.4rem; opacity: 0.65; }
   .contact-bottom { grid-template-columns: 1fr; gap: 2rem; margin-top: 2.5rem; }
   .contact-links-grid { grid-template-columns: 1fr; }
@@ -362,7 +370,7 @@ h1, h2, h3, p { margin-top: 0; }
       </section>
 
       <section class="about section-pad" id="about" aria-labelledby="about-title">
-        <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span><span>DEVELOPER ADVOCACY &amp; COMMUNITY</span></div>
+        <div class="section-label"><span data-scramble>01 / ABOUT</span><span class="label-line"></span><span>DEVELOPER ADVOCACY &amp; COMMUNITY</span></div>
         <div class="about-grid">
           <h2 id="about-title">ABOUT<br /><span>SAHIB.</span></h2>
           <div class="about-copy">
@@ -376,26 +384,26 @@ h1, h2, h3, p { margin-top: 0; }
       </section>
 
       <section class="practice section-pad" id="practice" aria-labelledby="practice-title">
-        <div class="section-label"><span>02 / SERVICES</span><span class="label-line"></span><span>WAYS I CAN HELP</span></div>
+        <div class="section-label"><span data-scramble>02 / SERVICES</span><span class="label-line"></span><span>WAYS I CAN HELP</span></div>
         <div class="practice-grid">
           <h2 id="practice-title">HOW I<br /><span>CAN HELP.</span></h2>
           <div class="practice-list">
-            <article class="practice-item"><span class="practice-number">01</span><div><h3>ADVOCACY STRATEGY</h3><p>Plan programs that connect your product with developers.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
-            <article class="practice-item"><span class="practice-number">02</span><div><h3>DEVELOPER CONTENT</h3><p>Make technical stories clear, useful, and easy to share.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
-            <article class="practice-item"><span class="practice-number">03</span><div><h3>MEETUPS &amp; EVENTS</h3><p>Create meetups and hackathons that bring developers together.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
-            <article class="practice-item"><span class="practice-number">04</span><div><h3>COMMUNITY BUILDING</h3><p>Grow a welcoming community around your product.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">01</span><div><h3 data-scramble>ADVOCACY STRATEGY</h3><p>Plan programs that connect your product with developers.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">02</span><div><h3 data-scramble>DEVELOPER CONTENT</h3><p>Make technical stories clear, useful, and easy to share.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">03</span><div><h3 data-scramble>MEETUPS &amp; EVENTS</h3><p>Create meetups and hackathons that bring developers together.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">04</span><div><h3 data-scramble>COMMUNITY BUILDING</h3><p>Grow a welcoming community around your product.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
           </div>
         </div>
       </section>
 
       <section class="experience section-pad" aria-labelledby="experience-title">
-        <div class="section-label"><span>03 / EXPERIENCE</span><span class="label-line"></span><span>TEAMS I’VE WORKED WITH</span></div>
+        <div class="section-label"><span data-scramble>03 / EXPERIENCE</span><span class="label-line"></span><span>TEAMS I’VE WORKED WITH</span></div>
         <div class="experience-grid">
           <h2 id="experience-title">WHERE I’VE<br /><span>BEEN.</span></h2>
           <div class="experience-list">
-            <div class="experience-row"><span>2+ YEARS</span><div><h3>DEVELOPER ADVOCATE</h3><p>CODEBASICS</p></div><span class="experience-note">CURRENT ROLE</span></div>
+            <div class="experience-row"><span data-scramble>2+ YEARS</span><div><h3>DEVELOPER ADVOCATE</h3><p>CODEBASICS</p></div><span class="experience-note">CURRENT ROLE</span></div>
             <div class="experience-collaborations">
-              <h3>COMMUNITY &amp; DEVELOPER RELATIONS SUPPORT</h3>
+              <h3 data-scramble>COMMUNITY &amp; DEVELOPER RELATIONS SUPPORT</h3>
               <div class="collaboration-links">
                 <a href="https://www.dpdzero.com" target="_blank" rel="noopener noreferrer">DPDzero</a>
                 <a href="https://www.databricks.com" target="_blank" rel="noopener noreferrer">Databricks</a>
@@ -408,7 +416,7 @@ h1, h2, h3, p { margin-top: 0; }
       </section>
 
       <section class="community section-pad" id="community" aria-labelledby="community-title">
-        <div class="section-label"><span>04 / COMMUNITY</span><span class="label-line"></span><span>MEETUPS, TALKS &amp; FOUNDER WALKS</span></div>
+        <div class="section-label"><span data-scramble>04 / COMMUNITY</span><span class="label-line"></span><span>MEETUPS, TALKS &amp; FOUNDER WALKS</span></div>
         <div class="community-heading">
           <h2 id="community-title">OUT IN<br /><span>COMMUNITY.</span></h2>
           <p>Meetups, talks, hackathons, and founder walks—bringing developers together to learn and connect.</p>
@@ -442,14 +450,14 @@ h1, h2, h3, p { margin-top: 0; }
       </section>
 
       <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
-        <div class="section-label section-label-light"><span>05 / SAY HELLO</span><span class="label-line"></span><span>THE NEXT PART STARTS HERE</span></div>
+        <div class="section-label section-label-light"><span data-scramble>05 / SAY HELLO</span><span class="label-line"></span><span>THE NEXT PART STARTS HERE</span></div>
         <div class="contact-content">
           <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR GLOBAL COLLABORATIONS</p>
           <h2 id="contact-title">LET’S MAKE<br />SOMETHING<br /><span>MATTER.</span></h2>
           <div class="contact-bottom">
             <p>Building a developer community or planning advocacy? Let’s talk.</p>
             <div class="contact-links">
-              <p class="contact-links-heading">CONNECT WITH ME</p>
+              <p class="contact-links-heading" data-scramble>CONNECT WITH ME</p>
               <div class="contact-links-grid">
                 <a class="contact-link" href="mailto:hello@sahibmusharraf.com"><span>EMAIL</span><strong>hello@sahibmusharraf.com</strong><b aria-hidden="true">↗</b></a>
                 <a class="contact-link" href="https://www.linkedin.com/in/sahib-musharraf/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Professional profile</strong><b aria-hidden="true">↗</b></a>
@@ -529,8 +537,77 @@ if (focusCycle && focusIndex && !window.matchMedia("(prefers-reduced-motion: red
   window.setTimeout(cycleFocus, 900);
 }
 
+const scrambleRuns = new WeakMap();
+const scrambleOriginals = new WeakMap();
+
+const scrambleText = (element) => {
+  if (!scrambleOriginals.has(element)) {
+    scrambleOriginals.set(element, element.textContent.trim());
+  }
+  const original = scrambleOriginals.get(element);
+  const run = (scrambleRuns.get(element) || 0) + 1;
+  scrambleRuns.set(element, run);
+  const characters = Array.from(original);
+  const letterCount = characters.filter((character) => /[A-Z0-9]/i.test(character)).length;
+  const glyphs = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+  const frameCount = 8;
+  let frame = 0;
+  let revealed = 0;
+
+  element.setAttribute("aria-label", original);
+
+  const render = () => {
+    if (scrambleRuns.get(element) !== run) return;
+
+    revealed = Math.floor((frame / frameCount) * letterCount);
+    let letterIndex = 0;
+    element.textContent = characters.map((character) => {
+      if (!/[A-Z0-9]/i.test(character)) return character;
+      return letterIndex++ < revealed
+        ? character
+        : glyphs[Math.floor(Math.random() * glyphs.length)];
+    }).join("");
+
+    if (frame < frameCount) {
+      frame += 1;
+      window.setTimeout(render, 35);
+    } else {
+      element.textContent = original;
+    }
+  };
+
+  render();
+};
+
+const contactLinks = document.querySelectorAll(".contact-link");
+const contactGlitchRuns = new WeakMap();
+
+contactLinks.forEach((link) => {
+  const textTargets = link.querySelectorAll(":scope > span, :scope > strong");
+  const accessibleName = Array.from(textTargets, (element) => element.textContent.trim()).join(": ");
+  link.setAttribute("aria-label", accessibleName);
+
+  const glitchLink = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const run = (contactGlitchRuns.get(link) || 0) + 1;
+    contactGlitchRuns.set(link, run);
+    link.classList.remove("is-glitching");
+    void link.offsetWidth;
+    link.classList.add("is-glitching");
+    textTargets.forEach(scrambleText);
+
+    window.setTimeout(() => {
+      if (contactGlitchRuns.get(link) === run) link.classList.remove("is-glitching");
+    }, 320);
+  };
+
+  link.addEventListener("mouseenter", glitchLink);
+  link.addEventListener("focus", glitchLink);
+});
+
 const revealTargets = document.querySelectorAll(
-  ".section-label, .about-grid, .practice-item, .experience-row, .community-heading, .event-card, .contact-content",
+  ".section-label, .about-grid, .practice-item, .experience-row, .experience-collaborations, .community-heading, .event-card, .contact-content",
 );
 
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -542,6 +619,8 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("is-visible");
+          if (entry.target.matches("[data-scramble]")) scrambleText(entry.target);
+          entry.target.querySelectorAll("[data-scramble]").forEach(scrambleText);
           observer.unobserve(entry.target);
         }
       });
