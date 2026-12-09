@@ -80,16 +80,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
   text-decoration: none;
 }
 .wordmark-mark, .footer-mark {
-  display: grid;
+  display: block;
   width: 2.45rem;
   aspect-ratio: 1;
-  place-items: center;
   border-radius: 50%;
-  background: var(--orange);
-  color: var(--ink);
-  font-family: var(--display);
-  font-size: 1.2rem;
-  letter-spacing: -0.1em;
+  object-fit: cover;
 }
 .wordmark small { color: var(--ink-soft); font-size: 0.56rem; font-weight: 600; }
 
@@ -117,7 +112,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   display: grid;
   min-width: 0;
   min-height: min(850px, 100svh);
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1fr;
   overflow: hidden;
   padding: 9.5rem var(--gutter) 7.5rem;
   align-items: center;
@@ -146,7 +141,7 @@ h1, h2, h3, p { margin-top: 0; }
 .hero h1 {
   position: relative;
   z-index: 1;
-  width: 120%;
+  width: 100%;
   min-width: 0;
   font-size: clamp(4.6rem, 10.2vw, 10rem);
 }
@@ -166,64 +161,6 @@ h1, h2, h3, p { margin-top: 0; }
   transition: transform 180ms ease, background 180ms ease, color 180ms ease;
 }
 .round-link:hover { transform: translateY(0.2rem); background: var(--ink); color: var(--paper); }
-
-.hero-art {
-  position: relative;
-  width: min(44vw, 36rem);
-  aspect-ratio: 0.94;
-  justify-self: end;
-  margin: 0 -3vw 1rem 0;
-  overflow: hidden;
-  background: var(--yellow);
-}
-.sun-shape {
-  position: absolute;
-  top: 21%;
-  left: 23%;
-  width: 55%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--orange);
-}
-.sun-shape::after {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 19%;
-  aspect-ratio: 1;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-  content: "";
-  transform: translate(-50%, -50%);
-}
-.orbit { position: absolute; top: 50%; left: 50%; width: 83%; height: 42%; border: 1px solid var(--ink); border-radius: 50%; transform: translate(-50%, -50%) rotate(-42deg); }
-.orbit-two { width: 100%; height: 55%; transform: translate(-50%, -50%) rotate(53deg); }
-.art-caption { position: absolute; z-index: 1; font-size: 0.56rem; font-weight: 800; letter-spacing: 0.12em; }
-.art-caption span { color: var(--ink-soft); font-weight: 500; }
-.art-caption-top { top: 1.5rem; left: 1.5rem; }
-.art-caption-bottom { bottom: 1.5rem; left: 1.5rem; line-height: 1.6; }
-.art-index { position: absolute; right: 1.5rem; bottom: 1.45rem; font-family: var(--display); font-size: 1.35rem; letter-spacing: -0.1em; }
-.art-cross { position: absolute; z-index: 2; font-size: 1.7rem; font-weight: 300; }
-.cross-one { top: 22%; right: 22%; }
-.cross-two { bottom: 22%; left: 20%; }
-
-.hero-ticker {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  display: flex;
-  height: 3.4rem;
-  align-items: center;
-  overflow: hidden;
-  background: var(--orange);
-  transform: rotate(-1.1deg) scale(1.02);
-  transform-origin: left center;
-}
-.ticker-track { display: flex; width: max-content; align-items: center; gap: 2.3rem; animation: ticker 28s linear infinite; }
-.ticker-track span { font-size: 0.67rem; font-weight: 900; letter-spacing: 0.15em; white-space: nowrap; }
-.ticker-track b { font-size: 1.1rem; }
-@keyframes ticker { to { transform: translateX(-50%); } }
 
 .section-pad { padding: clamp(5rem, 10vw, 10rem) var(--gutter); }
 .section-label { display: flex; align-items: center; gap: 1rem; color: var(--ink-soft); font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; }
@@ -258,22 +195,21 @@ h1, h2, h3, p { margin-top: 0; }
 .experience-row h3 { margin: 0 0 0.35rem; color: #c64023; font-size: 0.98rem; font-weight: 900; letter-spacing: 0.04em; }
 .experience-row p { margin: 0; color: #41443d; font-size: 0.9rem; }
 .experience-footnote { margin: 1.8rem 0 0; color: #41443d; font-size: 0.95rem; line-height: 1.65; }
+.experience-collaborations { margin-top: 2rem; }
+.experience-collaborations h3 { margin: 0 0 0.75rem; color: #41443d; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; }
+.collaboration-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.collaboration-links a { padding: 0.65rem 0.85rem; border: 1px solid var(--line); font-size: 0.78rem; font-weight: 800; text-decoration: none; }
+.collaboration-links a:hover { border-color: var(--orange); color: #c64023; }
 
 .community-heading { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 7vw; align-items: end; margin: 5rem 0 3rem; }
 .community h2 { margin: 0; font-size: clamp(3.8rem, 8vw, 7.5rem); }
 .community-heading p { max-width: 35rem; margin: 0; color: #41443d; font-size: 1.08rem; line-height: 1.75; }
-.event-gallery { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; }
-.event-card { position: relative; min-width: 0; margin: 0; overflow: hidden; background: var(--paper-deep); }
+.event-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.event-card { position: relative; min-width: 0; aspect-ratio: 1.2; margin: 0; overflow: hidden; background: var(--paper-deep); }
 .event-card img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 450ms ease; }
 .event-card::after { position: absolute; inset: auto 0 0; height: 38%; background: linear-gradient(transparent, rgba(0, 0, 0, 0.65)); content: ""; pointer-events: none; }
 .event-card figcaption { position: absolute; z-index: 1; bottom: 0; left: 0; padding: 1rem; color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.09em; }
 .event-card:hover img { transform: scale(1.035); }
-.event-card-tall { grid-column: span 5; aspect-ratio: 0.88; }
-.event-card-wide { grid-column: span 7; aspect-ratio: 1.5; }
-.event-card-third { grid-column: span 4; aspect-ratio: 0.92; }
-.event-card-group { grid-column: span 4; aspect-ratio: 1.15; }
-.event-card-featured { grid-column: 3 / span 8; aspect-ratio: 1.4; }
-
 .contact { position: relative; overflow: hidden; }
 .contact-content { position: relative; z-index: 1; margin: 5rem 0 0 10%; }
 .contact .eyebrow { color: #b6b8ad; }
@@ -293,9 +229,8 @@ h1, h2, h3, p { margin-top: 0; }
 @keyframes slow-spin { to { transform: rotate(360deg); } }
 
 .site-footer { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 2rem; padding: 1.4rem var(--gutter); background: var(--orange); }
-.footer-mark { background: var(--ink); color: var(--paper); text-decoration: none; }
+.footer-mark { text-decoration: none; }
 .site-footer p, .site-footer small, .footer-links { margin: 0; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; }
-.site-footer p span { margin: 0 0.5rem; }
 .footer-links { display: flex; gap: 1.3rem; }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover { text-decoration: underline; }
@@ -312,15 +247,11 @@ h1, h2, h3, p { margin-top: 0; }
     letter-spacing: -0.055em;
     line-height: 0.98;
   }
-  .hero-art { position: absolute; top: 14rem; right: -14vw; width: 48vw; opacity: 0.76; }
   .hero-copy { min-height: 34rem; display: flex; flex-direction: column; justify-content: center; }
   .hero-bottom { position: relative; z-index: 1; }
   .about-grid, .practice-grid, .experience-grid { grid-template-columns: 1fr; gap: 3rem; }
   .community-heading { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 3.8rem; }
   .event-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .event-card-tall, .event-card-wide, .event-card-third, .event-card-group, .event-card-featured { grid-column: span 1; aspect-ratio: 1; }
-  .event-card-tall, .event-card-third { aspect-ratio: 0.82; }
-  .event-card-featured { grid-column: 1 / -1; aspect-ratio: 1.35; }
   .practice h2 br, .experience h2 br { display: none; }
   .practice h2, .experience h2 { font-size: clamp(3.9rem, 12vw, 6.5rem); }
   .contact-content { margin-left: 0; }
@@ -342,14 +273,10 @@ h1, h2, h3, p { margin-top: 0; }
   .hero { min-height: 47rem; padding-top: 7rem; padding-bottom: 5.4rem; }
   .hero-copy { min-height: 35rem; justify-content: center; }
   .hero h1 { font-size: clamp(2.3rem, 11vw, 4rem); }
-  .hero-art { top: 9rem; right: -23vw; width: 67vw; opacity: 0.44; }
   .hero-intro { max-width: 16rem; font-size: 0.95rem; }
   .hero-bottom { width: 100%; gap: 0.75rem; margin-top: 1.8rem; }
   .hero-intro { min-width: 0; max-width: calc(100% - 3.75rem); flex: 1; }
   .round-link { width: 2.9rem; height: 2.9rem; }
-  .hero-ticker { height: 2.8rem; }
-  .ticker-track { gap: 1.4rem; }
-  .ticker-track span { font-size: 0.58rem; }
   .section-pad { padding-top: 5rem; padding-bottom: 5rem; }
   .section-label { gap: 0.65rem; font-size: 0.58rem; }
   .section-label > span:last-child { display: none; }
@@ -370,8 +297,6 @@ h1, h2, h3, p { margin-top: 0; }
   .contact-content { margin-top: 3.8rem; }
   .community h2 { font-size: clamp(2.6rem, 11.5vw, 4.2rem); }
   .event-gallery { grid-template-columns: 1fr; gap: 0.9rem; }
-  .event-card-tall, .event-card-third { aspect-ratio: 0.9; }
-  .event-card-wide, .event-card-group, .event-card-featured { grid-column: 1; aspect-ratio: 1.2; }
   .contact h2 { font-size: clamp(2.3rem, 10vw, 4rem); }
   .contact-spark { top: 16%; right: -0.4rem; opacity: 0.65; }
   .contact-bottom { grid-template-columns: 1fr; gap: 2rem; margin-top: 2.5rem; }
@@ -393,7 +318,7 @@ h1, h2, h3, p { margin-top: 0; }
 
     <header class="site-header">
       <a class="wordmark" href="#top" aria-label="Sahib, home">
-        <span class="wordmark-mark" aria-hidden="true">S.</span>
+        <img class="wordmark-mark" src="assets/portrait.png" alt="" />
         <span>SAHIB<br /><small>PERSONAL PORTFOLIO</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -418,22 +343,6 @@ h1, h2, h3, p { margin-top: 0; }
             <a class="round-link" href="#practice" aria-label="Explore services"><span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="hero-art" aria-label="Abstract geometric illustration">
-          <div class="art-caption art-caption-top">FIG. 01 <span>/ COMMUNITY IN MOTION</span></div>
-          <div class="sun-shape" aria-hidden="true"></div>
-          <div class="orbit orbit-one" aria-hidden="true"></div>
-          <div class="orbit orbit-two" aria-hidden="true"></div>
-          <div class="art-cross cross-one" aria-hidden="true">+</div>
-          <div class="art-cross cross-two" aria-hidden="true">+</div>
-          <div class="art-caption art-caption-bottom">BUILD TRUST<br /><span>GROW TOGETHER</span></div>
-          <span class="art-index" aria-hidden="true">01</span>
-        </div>
-        <div class="hero-ticker" aria-hidden="true">
-          <div class="ticker-track">
-            <span>DEVELOPER FIRST</span><b>✳</b><span>QUALITY ALWAYS</span><b>✳</b>
-            <span>DEVELOPER FIRST</span><b>✳</b><span>QUALITY ALWAYS</span><b>✳</b>
-          </div>
-        </div>
       </section>
 
       <section class="about section-pad" id="about" aria-labelledby="about-title">
@@ -446,7 +355,7 @@ h1, h2, h3, p { margin-top: 0; }
             </figure>
             <div class="about-writing">
               <p class="about-lede">I help AI companies build meaningful relationships with developers.</p>
-              <p class="body-copy">I’ve built active communities and partnered with multiple companies to grow their reach among developers. I bring a community-first approach to every project and care deeply about delivering high-quality work.</p>
+              <p class="body-copy">I’ve built active communities and partnered with multiple companies to grow their reach among developers. I also consult with companies on planning developer advocacy activities tailored to their products and developer communities. I bring a community-first approach to every project and care deeply about delivering high-quality work.</p>
               <a class="text-link" href="#contact">LET’S CONNECT <span aria-hidden="true">↗</span></a>
             </div>
           </div>
@@ -458,10 +367,11 @@ h1, h2, h3, p { margin-top: 0; }
         <div class="practice-grid">
           <h2 id="practice-title">WHAT I<br /><span>CAN<br />OFFER.</span></h2>
           <div class="practice-list">
-            <article class="practice-item"><span class="practice-number">01</span><div><h3>MEETUP ORGANIZATION</h3><p>Plan and host meetups that bring developers together to connect and share ideas.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
-            <article class="practice-item"><span class="practice-number">02</span><div><h3>DEVELOPER MARKETING</h3><p>Run developer marketing that helps AI companies reach and engage developers.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
-            <article class="practice-item"><span class="practice-number">03</span><div><h3>PRODUCT COMMUNITY BUILDING</h3><p>Build and grow an active community around your product.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
-            <article class="practice-item"><span class="practice-number">04</span><div><h3>COMMUNITY LEADERSHIP</h3><p>Lead a community and keep members connected, active, and engaged.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">01</span><div><h3>DEVELOPER ADVOCACY CONSULTING</h3><p>Shape developer advocacy plans and choose activities that connect your product with developers.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">02</span><div><h3>MEETUP ORGANIZATION</h3><p>Plan and host meetups that bring developers together to connect and share ideas.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">03</span><div><h3>DEVELOPER MARKETING</h3><p>Run developer marketing that helps AI companies reach and engage developers.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">04</span><div><h3>PRODUCT COMMUNITY BUILDING</h3><p>Build and grow an active community around your product.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
+            <article class="practice-item"><span class="practice-number">05</span><div><h3>COMMUNITY LEADERSHIP</h3><p>Lead a community and keep members connected, active, and engaged.</p></div><span class="practice-symbol" aria-hidden="true">↘</span></article>
           </div>
         </div>
       </section>
@@ -472,6 +382,15 @@ h1, h2, h3, p { margin-top: 0; }
           <h2 id="experience-title">WHERE I’VE<br /><span>BEEN.</span></h2>
           <div class="experience-list">
             <div class="experience-row"><span>2+ YEARS</span><div><h3>DEVELOPER ADVOCATE</h3><p>CODEBASICS</p></div><span class="experience-note">CURRENT ROLE</span></div>
+            <div class="experience-collaborations">
+              <h3>COMMUNITY &amp; DEVELOPER RELATIONS SUPPORT</h3>
+              <div class="collaboration-links">
+                <a href="https://www.dpdzero.com" target="_blank" rel="noopener noreferrer">DPDzero</a>
+                <a href="https://www.databricks.com" target="_blank" rel="noopener noreferrer">Databricks</a>
+                <a href="https://neo4j.com" target="_blank" rel="noopener noreferrer">Neo4j</a>
+                <a href="https://murf.ai" target="_blank" rel="noopener noreferrer">Murf AI</a>
+              </div>
+            </div>
             <p class="experience-footnote">Based in Bengaluru and available to work with teams around the world.</p>
           </div>
         </div>
@@ -484,27 +403,27 @@ h1, h2, h3, p { margin-top: 0; }
           <p>I’ve worked on and organized meetups, hackathons, and other community events, bringing developers together to share ideas, learn, and build.</p>
         </div>
         <div class="event-gallery">
-          <figure class="event-card event-card-tall">
-            <img src="assets/physical-ai-talk.jpg" alt="Sahib speaking into a microphone at a developer event" loading="lazy" decoding="async" />
-            <figcaption>SHARING WITH DEVELOPERS</figcaption>
+          <figure class="event-card">
+            <img src="assets/founders-walk.jpg" alt="Founders and developers walking together outdoors" loading="lazy" decoding="async" />
+            <figcaption>FOUNDERS WALK WITH FOUNDERS</figcaption>
           </figure>
-          <figure class="event-card event-card-wide">
+          <figure class="event-card">
             <img src="assets/community-meetup.jpg" alt="A large group gathered at a community meetup" loading="lazy" decoding="async" />
             <figcaption>COMMUNITY MEETUP</figcaption>
           </figure>
-          <figure class="event-card event-card-third">
-            <img src="assets/meetup-talk.jpg" alt="Sahib speaking to attendees at a meetup" loading="lazy" decoding="async" />
-            <figcaption>MEETUPS &amp; TALKS</figcaption>
+          <figure class="event-card">
+            <img src="assets/physical-ai-talk.jpg" alt="Sahib speaking into a microphone at a developer event" loading="lazy" decoding="async" />
+            <figcaption>SHARING WITH DEVELOPERS</figcaption>
           </figure>
-          <figure class="event-card event-card-third">
+          <figure class="event-card">
             <img src="assets/developer-gathering.jpg" alt="A small group of developers gathered outdoors" loading="lazy" decoding="async" />
             <figcaption>DEVELOPER GATHERING</figcaption>
           </figure>
-          <figure class="event-card event-card-group">
+          <figure class="event-card">
             <img src="assets/community-group.jpg" alt="Group photo at a developer community event" loading="lazy" decoding="async" />
             <figcaption>COMMUNITY EVENT</figcaption>
           </figure>
-          <figure class="event-card event-card-featured">
+          <figure class="event-card">
             <img src="assets/community-outdoor.jpg" alt="Developers together at an outdoor community gathering" loading="lazy" decoding="async" />
             <figcaption>COMMUNITY IN ACTION</figcaption>
           </figure>
@@ -535,8 +454,8 @@ h1, h2, h3, p { margin-top: 0; }
     </main>
 
     <footer class="site-footer">
-      <a class="footer-mark" href="#top">S.</a>
-      <p>MADE WITH INTENTION <span>✳</span> BENGALURU · WORLDWIDE</p>
+      <a href="#top" aria-label="Sahib, back to top"><img class="footer-mark" src="assets/portrait.png" alt="" /></a>
+      <p>BENGALURU · WORLDWIDE</p>
       <div class="footer-links"><a href="#top">BACK TO TOP ↑</a></div>
       <small>© <span id="current-year">2026</span> SAHIB</small>
     </footer>
