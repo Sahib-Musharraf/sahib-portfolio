@@ -210,6 +210,44 @@ h1, h2, h3, p { margin-top: 0; }
 .community-heading { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 7vw; align-items: end; margin: 3rem 0 2rem; }
 .community h2 { margin: 0; font-size: clamp(3.3rem, 6.8vw, 6.2rem); }
 .community-heading p { max-width: 35rem; margin: 0; color: var(--ink-soft); font-size: 1.08rem; line-height: 1.75; }
+.community-club {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: center;
+  margin: 0 0 2rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.community-club-copy { max-width: 43rem; }
+.community-club-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--ink-soft);
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.community-club h3 { margin: 0 0 0.35rem; font-size: 1.05rem; letter-spacing: -0.02em; }
+.community-club p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.65; }
+.community-club-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: border-color 180ms ease, color 180ms ease;
+}
+.community-club-link:hover { border-color: var(--orange); color: var(--orange); }
 .event-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .event-card { position: relative; min-width: 0; aspect-ratio: 1.2; margin: 0; overflow: hidden; background: var(--paper-deep); }
 .event-card img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 450ms ease; }
@@ -265,6 +303,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-bottom { position: relative; z-index: 1; }
   .about-grid, .practice-grid, .experience-grid { grid-template-columns: 1fr; gap: 3rem; }
   .community-heading { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 2rem; }
+  .community-club { grid-template-columns: 1fr; gap: 1rem; }
   .event-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .practice h2 br, .experience h2 br { display: none; }
   .practice h2, .experience h2 { font-size: clamp(3.2rem, 10vw, 5.4rem); }
@@ -311,6 +350,7 @@ h1, h2, h3, p { margin-top: 0; }
   .experience-note { grid-column: 2; }
   .contact-content { margin-top: 2rem; }
   .community h2 { font-size: clamp(2.4rem, 9.5vw, 3.7rem); }
+  .community-club-link { width: fit-content; }
   .event-gallery { grid-template-columns: 1fr; gap: 0.9rem; }
   .contact h2 { font-size: clamp(2.1rem, 9vw, 3.6rem); }
   .contact-spark { top: 16%; right: -0.4rem; opacity: 0.65; }
@@ -420,6 +460,16 @@ h1, h2, h3, p { margin-top: 0; }
         <div class="community-heading">
           <h2 id="community-title">OUT IN<br /><span>COMMUNITY.</span></h2>
           <p>Meetups, talks, hackathons, and founder walks—bringing developers together to learn and connect.</p>
+        </div>
+        <div class="community-club">
+          <div class="community-club-copy">
+            <span class="community-club-label">Leading Indian Data Club</span>
+            <h3>Indian Data Club</h3>
+            <p>A fast-growing community for Data &amp; AI enthusiasts, connecting students and professionals through events, workshops, and real-world projects.</p>
+          </div>
+          <a class="community-club-link" href="https://linktr.ee/indiandataclub" target="_blank" rel="noopener noreferrer">
+            <span>Explore Indian Data Club</span><span aria-hidden="true">↗</span>
+          </a>
         </div>
         <div class="event-gallery">
           <figure class="event-card">
