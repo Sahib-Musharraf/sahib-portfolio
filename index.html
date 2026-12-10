@@ -149,6 +149,23 @@ h1, h2, h3, p { margin-top: 0; }
 .about h2 span, .practice h2 span, .experience h2 span, .community h2 span { color: var(--ink-soft); }
 .hero-bottom { display: flex; max-width: 33rem; align-items: end; justify-content: space-between; gap: 1.5rem; margin-top: 2.4rem; }
 .hero-intro { max-width: 24rem; margin-bottom: 0; color: var(--ink-soft); font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.65; }
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.25rem;
+  align-items: center;
+  margin-top: 1.25rem;
+}
+.hero-actions a,
+.hero-actions span {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+}
+.hero-actions a { border-bottom: 1px solid var(--ink); padding-bottom: 0.35rem; }
+.hero-actions a:hover { color: var(--orange); border-color: var(--orange); }
+.hero-actions span { color: var(--ink-soft); }
 .round-link {
   display: grid;
   width: 3.35rem;
@@ -401,6 +418,10 @@ h1, h2, h3, p { margin-top: 0; }
           <div class="hero-bottom">
             <p class="hero-intro">I help AI teams earn developer trust through advocacy and community.</p>
             <a class="round-link" href="#practice" aria-label="Explore services"><span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-actions" aria-label="Contact and meeting links">
+            <a href="mailto:hello@sahibmusharraf.com">hello@sahibmusharraf.com</a>
+            <span>Book a meeting</span>
           </div>
         </div>
         <figure class="hero-portrait">
