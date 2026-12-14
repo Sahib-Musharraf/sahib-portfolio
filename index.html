@@ -156,8 +156,7 @@ h1, h2, h3, p { margin-top: 0; }
   align-items: center;
   margin-top: 1.25rem;
 }
-.hero-actions a,
-.hero-actions span {
+.hero-actions a {
   display: inline-flex;
   min-height: 2.9rem;
   align-items: center;
@@ -179,7 +178,6 @@ h1, h2, h3, p { margin-top: 0; }
   color: var(--orange);
 }
 .hero-actions a:active { transform: translateY(0); }
-.hero-actions span { color: var(--ink-soft); }
 .round-link {
   display: grid;
   width: 3.35rem;
@@ -303,9 +301,9 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-links { min-width: 0; }
 .contact-links-heading { margin: 0 0 0.6rem; color: var(--ink-soft); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; }
 .contact-links-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; border-top: 1px solid var(--line); }
-.contact-link, .contact-link-placeholder { display: grid; min-width: 0; grid-template-columns: 1fr; gap: 0.35rem; align-items: center; padding: 0.85rem 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
-.contact-link > span, .contact-link-placeholder > span { color: var(--ink-soft); font-size: 0.65rem; font-weight: 800; letter-spacing: 0.09em; }
-.contact-link strong, .contact-link-placeholder strong { overflow-wrap: anywhere; font-size: 0.88rem; font-weight: 800; }
+.contact-link { display: grid; min-width: 0; grid-template-columns: 1fr; gap: 0.35rem; align-items: center; padding: 0.85rem 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.contact-link > span { color: var(--ink-soft); font-size: 0.65rem; font-weight: 800; letter-spacing: 0.09em; }
+.contact-link strong { overflow-wrap: anywhere; font-size: 0.88rem; font-weight: 800; }
 .contact-link:hover strong { color: var(--orange); }
 .contact-link.is-glitching > span, .contact-link.is-glitching strong { animation: contact-text-glitch 280ms steps(2, end); }
 @keyframes contact-text-glitch {
@@ -445,8 +443,8 @@ h1, h2, h3, p { margin-top: 0; }
             <a class="round-link" href="#practice" aria-label="Explore services"><span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-actions" aria-label="Contact and meeting links">
-            <a href="mailto:hello@sahibmusharraf.com">hello@sahibmusharraf.com</a>
-            <span>Book a meeting</span>
+            <a href="mailto:sahib@indiandataclub.com">sahib@indiandataclub.com</a>
+            <a href="https://bookings.cloud.microsoft/bookings/homepage" target="_blank" rel="noopener noreferrer">Book a meeting</a>
           </div>
         </div>
         <figure class="hero-portrait">
@@ -579,12 +577,12 @@ h1, h2, h3, p { margin-top: 0; }
             <div class="contact-links">
               <p class="contact-links-heading" data-scramble>CONNECT WITH ME</p>
               <div class="contact-links-grid">
-                <a class="contact-link" href="mailto:hello@sahibmusharraf.com"><span>EMAIL</span><strong>hello@sahibmusharraf.com</strong></a>
+                <a class="contact-link" href="mailto:sahib@indiandataclub.com"><span>EMAIL</span><strong>sahib@indiandataclub.com</strong></a>
                 <a class="contact-link" href="https://www.linkedin.com/in/sahib-musharraf/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Professional profile</strong></a>
                 <a class="contact-link" href="https://github.com/Sahib-Musharraf" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>Sahib-Musharraf</strong></a>
                 <a class="contact-link" href="https://x.com/sahib_404" target="_blank" rel="noopener noreferrer"><span>X</span><strong>@sahib_404</strong></a>
                 <a class="contact-link" href="https://whatsapp.com/channel/0029Vb77RuSBFLgRGQGMUT35" target="_blank" rel="noopener noreferrer"><span>WHATSAPP CHANNEL</span><strong>Join the channel</strong></a>
-                <div class="contact-link-placeholder"><span>MEETING</span><strong>Book a meeting</strong></div>
+                <a class="contact-link" href="https://bookings.cloud.microsoft/bookings/homepage" target="_blank" rel="noopener noreferrer"><span>MEETING</span><strong>Book a meeting</strong></a>
               </div>
             </div>
           </div>
