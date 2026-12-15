@@ -431,7 +431,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-intro { max-width: 16rem; font-size: 0.95rem; }
   .hero-bottom { width: 100%; gap: 0.75rem; margin-top: 1.8rem; }
   .hero-intro { min-width: 0; max-width: calc(100% - 3.75rem); flex: 1; }
-  .round-link { width: 2.9rem; height: 2.9rem; }
+  .round-link { width: 2.9rem; height: 2.9rem; border-color: var(--orange); color: var(--orange); }
   .hero-portrait figcaption { gap: 0.3rem; font-size: 0.5rem; letter-spacing: 0.06em; }
   .hero-portrait figcaption span { white-space: nowrap; }
   .hero-portrait figcaption span:last-child { margin-left: auto; text-align: right; }
@@ -447,6 +447,7 @@ h1, h2, h3, p { margin-top: 0; }
   .practice h2 br, .experience h2 br { display: block; }
   .practice h2, .experience h2 { font-size: clamp(2.5rem, 9vw, 3.4rem); }
   .practice-summary { grid-template-columns: 1.5rem minmax(0, 1fr) 1.3rem; gap: 0.7rem; }
+  .practice-symbol { color: var(--orange); }
   .practice-detail { margin-right: 2rem; margin-left: 2.2rem; }
   .experience { padding-top: 1rem; }
   .experience-grid { gap: 2rem; }
@@ -455,6 +456,7 @@ h1, h2, h3, p { margin-top: 0; }
   .contact-content { margin-top: 2rem; }
   .community h2 { font-size: clamp(2.4rem, 9.5vw, 3.7rem); }
   .community-club-link { width: fit-content; }
+  .community-club-link > span:last-child { color: var(--orange); }
   .event-gallery { grid-template-columns: 1fr; gap: 0.9rem; }
   .contact h2 { font-size: clamp(2.1rem, 9vw, 3.6rem); }
   .contact-spark { top: 16%; right: -0.4rem; opacity: 0.65; }
@@ -562,6 +564,13 @@ h1, h2, h3, p { margin-top: 0; }
               <div class="practice-detail">
                 <p>Build a sustainable space where developers can learn, share feedback, and help each other. A clear purpose and thoughtful participation make the community valuable to both its members and your team.</p>
                 <p><span class="practice-detail-label">This can include</span> community positioning, onboarding, engagement rhythms, moderation practices, and ways to recognize member contributions.</p>
+              </div>
+            </details>
+            <details class="practice-item">
+              <summary class="practice-summary"><span class="practice-number">05</span><span><span class="practice-title" data-scramble>PROGRAM MANAGEMENT</span><span class="practice-summary-description">Manage and curate developer programs from planning through delivery.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <div class="practice-detail">
+                <p>Shape a program around its audience and goals, then coordinate the content, contributors, and logistics to deliver it smoothly.</p>
+                <p><span class="practice-detail-label">This can include</span> program design and curation, agenda development, speaker and partner coordination, timelines, communications, event logistics, and follow-up.</p>
               </div>
             </details>
           </div>
