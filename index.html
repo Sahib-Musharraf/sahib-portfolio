@@ -289,6 +289,8 @@ h1, h2, h3, p { margin-top: 0; }
 .practice-detail { margin: 0 3rem; padding: 0 0 1.4rem; }
 .practice-detail p + p { margin-top: 0.7rem; }
 .practice-detail .practice-detail-label { color: var(--ink); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.practice-bullets { display: grid; gap: 0.35rem; margin: 0.8rem 0 0; padding-left: 1.1rem; color: var(--ink-soft); font-size: 0.9rem; line-height: 1.6; }
+.practice-bullets li::marker { color: var(--orange); }
 
 .experience { padding-top: 2rem; background: var(--paper-deep); }
 .experience-row { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 1rem; align-items: start; padding: 1.3rem 0; border-top: 1px solid var(--line); }
@@ -509,7 +511,7 @@ h1, h2, h3, p { margin-top: 0; }
             <a class="round-link" href="#practice" aria-label="Explore services"><span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-actions" aria-label="Contact and meeting links">
-            <a href="mailto:sahib@indiandataclub.com">sahib@indiandataclub.com</a>
+            <a href="mailto:hello@sahibmusharraf.com">hello@sahibmusharraf.com</a>
             <a href="https://bookings.cloud.microsoft/bookings/homepage" target="_blank" rel="noopener noreferrer">Book a meeting</a>
           </div>
         </div>
@@ -539,38 +541,87 @@ h1, h2, h3, p { margin-top: 0; }
           <h2 id="practice-title">HOW I<br /><span>CAN HELP.</span></h2>
           <div class="practice-list">
             <details class="practice-item">
-              <summary class="practice-summary"><span class="practice-number">01</span><span><span class="practice-title" data-scramble>ADVOCACY STRATEGY</span><span class="practice-summary-description">Plan programs that connect your product with developers.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <summary class="practice-summary"><span class="practice-number">01</span><span><span class="practice-title" data-scramble>ADVOCACY STRATEGY</span><span class="practice-summary-description">Plan developer advocacy around your product goals.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
               <div class="practice-detail">
-                <p>Turn developer advocacy into a focused program tied to your product goals. Together, we can identify the right developer audiences, shape useful engagement themes, and plan activity around launches and ongoing product adoption.</p>
-                <p><span class="practice-detail-label">This can include</span> audience and channel planning, advocacy campaigns, launch support, and ways to learn what is resonating with developers.</p>
+                <p>Build trust with developer audiences through thoughtful, sustained advocacy tied to your product direction.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>Audience and channel planning</li>
+                  <li>Developer outreach, advocacy campaigns, and product adoption</li>
+                  <li>Launch support, technical storytelling, and ecosystem growth</li>
+                </ul>
               </div>
             </details>
             <details class="practice-item">
-              <summary class="practice-summary"><span class="practice-number">02</span><span><span class="practice-title" data-scramble>DEVELOPER CONTENT</span><span class="practice-summary-description">Make technical stories clear, useful, and easy to share.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <summary class="practice-summary"><span class="practice-number">02</span><span><span class="practice-title" data-scramble>DEVELOPER CONTENT</span><span class="practice-summary-description">Turn complex product ideas into useful developer resources.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
               <div class="practice-detail">
-                <p>Translate complex product ideas into practical content that helps developers understand what a tool does and how to use it. Content is shaped around real workflows, clear examples, and developer questions.</p>
-                <p><span class="practice-detail-label">This can include</span> tutorials, technical explainers, demos, launch content, and stories informed by community feedback.</p>
+                <p>Create clear, practical materials that help developers understand a tool and apply it in real workflows.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>Tutorials, technical explainers, and demos</li>
+                  <li>Launch content and technical stories</li>
+                  <li>Developer questions and community feedback</li>
+                </ul>
               </div>
             </details>
             <details class="practice-item">
-              <summary class="practice-summary"><span class="practice-number">03</span><span><span class="practice-title" data-scramble>MEETUPS &amp; EVENTS</span><span class="practice-summary-description">Create meetups and hackathons that bring developers together.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <summary class="practice-summary"><span class="practice-number">03</span><span><span class="practice-title" data-scramble>MEETUPS &amp; EVENTS</span><span class="practice-summary-description">Bring developers together to learn, build, and connect.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
               <div class="practice-detail">
-                <p>Create welcoming events where developers can learn, build, and connect with one another. Each format can be designed around your goals, audience, and the kind of participation you want to encourage.</p>
-                <p><span class="practice-detail-label">This can include</span> event concepts and agendas, speaker and partner coordination, promotion, on-the-day support, and follow-up with attendees.</p>
+                <p>Shape welcoming experiences around your audience and goals, with clear planning and thoughtful delivery.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>Meetups, hackathons, and buildathons</li>
+                  <li>Workshops, bootcamps, and technical challenges</li>
+                  <li>Planning, promotion, speakers, partners, volunteers, and on-site operations</li>
+                </ul>
               </div>
             </details>
             <details class="practice-item">
               <summary class="practice-summary"><span class="practice-number">04</span><span><span class="practice-title" data-scramble>COMMUNITY BUILDING</span><span class="practice-summary-description">Grow a welcoming community around your product.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
               <div class="practice-detail">
-                <p>Build a sustainable space where developers can learn, share feedback, and help each other. A clear purpose and thoughtful participation make the community valuable to both its members and your team.</p>
-                <p><span class="practice-detail-label">This can include</span> community positioning, onboarding, engagement rhythms, moderation practices, and ways to recognize member contributions.</p>
+                <p>Create a sustainable space where developers can learn, share feedback, and help one another.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>Community strategy, positioning, and onboarding</li>
+                  <li>Community-led growth, engagement, and moderation</li>
+                  <li>Chapter and volunteer coordination; ecosystem partnerships</li>
+                </ul>
               </div>
             </details>
             <details class="practice-item">
-              <summary class="practice-summary"><span class="practice-number">05</span><span><span class="practice-title" data-scramble>PROGRAM MANAGEMENT</span><span class="practice-summary-description">Manage and curate developer programs from planning through delivery.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <summary class="practice-summary"><span class="practice-number">05</span><span><span class="practice-title" data-scramble>PROGRAM MANAGEMENT</span><span class="practice-summary-description">Coordinate developer initiatives from concept through delivery.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
               <div class="practice-detail">
-                <p>Shape a program around its audience and goals, then coordinate the content, contributors, and logistics to deliver it smoothly.</p>
-                <p><span class="practice-detail-label">This can include</span> program design and curation, agenda development, speaker and partner coordination, timelines, communications, event logistics, and follow-up.</p>
+                <p>Align each program with audience needs and goals, then structure it for smooth execution and useful outcomes.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>AI developer initiatives and learning programs</li>
+                  <li>Program design, curation, and agenda development</li>
+                  <li>Speaker and partner coordination, timelines, communications, logistics, and follow-up</li>
+                </ul>
+              </div>
+            </details>
+            <details class="practice-item">
+              <summary class="practice-summary"><span class="practice-number">06</span><span><span class="practice-title" data-scramble>PUBLIC SPEAKING &amp; HOSTING</span><span class="practice-summary-description">Make technical ideas engaging on stage and in conversation.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <div class="practice-detail">
+                <p>Adapt complex subjects to different audiences and facilitate lively, inclusive discussions.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>Technical talks on AI and emerging technology</li>
+                  <li>Panels, event hosting, MC work, and moderation</li>
+                  <li>Startup and entrepreneurship discussions</li>
+                </ul>
+              </div>
+            </details>
+            <details class="practice-item">
+              <summary class="practice-summary"><span class="practice-number">07</span><span><span class="practice-title" data-scramble>PARTNERSHIPS &amp; ECOSYSTEM</span><span class="practice-summary-description">Build collaborations that create shared value.</span></span><span class="practice-symbol" aria-hidden="true">↘</span></summary>
+              <div class="practice-detail">
+                <p>Connect developer communities with the organizations and people shaping the technology landscape.</p>
+                <p><span class="practice-detail-label">Key areas</span></p>
+                <ul class="practice-bullets">
+                  <li>Technology partnerships and startup ecosystem engagement</li>
+                  <li>Sponsorships and strategic collaborations</li>
+                  <li>Go-to-market community initiatives and industry networking</li>
+                </ul>
               </div>
             </details>
           </div>
@@ -650,7 +701,7 @@ h1, h2, h3, p { margin-top: 0; }
             <div class="contact-links">
               <p class="contact-links-heading" data-scramble>CONNECT WITH ME</p>
               <div class="contact-links-grid">
-                <a class="contact-link" href="mailto:sahib@indiandataclub.com"><span>EMAIL</span><strong>sahib@indiandataclub.com</strong></a>
+                <a class="contact-link" href="mailto:hello@sahibmusharraf.com"><span>EMAIL</span><strong>hello@sahibmusharraf.com</strong></a>
                 <a class="contact-link" href="https://www.linkedin.com/in/sahib-musharraf/" target="_blank" rel="noopener noreferrer"><span>LINKEDIN</span><strong>Professional profile</strong></a>
                 <a class="contact-link" href="https://github.com/Sahib-Musharraf" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><strong>Sahib-Musharraf</strong></a>
                 <a class="contact-link" href="https://x.com/sahib_404" target="_blank" rel="noopener noreferrer"><span>X</span><strong>@sahib_404</strong></a>
